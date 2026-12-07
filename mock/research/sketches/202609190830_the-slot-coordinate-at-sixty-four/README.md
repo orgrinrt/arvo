@@ -7,7 +7,7 @@ of a slot index, restate the range as a count, or restate it with an exclusive b
 that only the first reaches `W = 64`, because the other two keep a signed 64-bit index and the endpoints
 of both 64-bit ranges are not all signed 64-bit values.
 
-Cited by `mock/design_rounds/202609190823_topic.platform-width-types-on-a-wider-slot-coordinate.md`.
+Cited by `mock/design_rounds/202609190825/202609190823_topic.platform-width-types-on-a-wider-slot-coordinate.md`, the round now closed.
 
 ## Outcome
 
