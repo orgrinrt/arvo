@@ -5,7 +5,7 @@ with a message naming the width and the bound, per
 `ruling::never_a_runtime_check_and_one_lowered_path`, rather than producing a raw arithmetic error or
 a wrong value at runtime.
 
-Cited by `mock/design_rounds/202608312054_changelist.src.md`.
+Cited by `mock/design_rounds/202608312054/202608312054_changelist.src.lock.md`, the round now closed.
 
 ## Outcome
 
