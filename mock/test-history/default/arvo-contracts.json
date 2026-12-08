@@ -3,14 +3,14 @@
   "flavour": "",
   "member": "arvo-contracts",
   "green": {
-    "full": "119336bfefee2adf08b319cc34e0db11abdd909d451278ad3c4ae0139f71dd4a",
+    "full": "d1ca173b200f10a5a815d8fa9f4ca53601a87ffa3ca6c3e29acdce67fcfe5a90",
     "own": {
       "arvo-contracts": "ac5035dc7203af9b03b56ac8e340171839dee5c58ab76f94af1e6cc81a8d9d72",
-      "arvo-format": "4cbfd5fbc6d5f9c7b91c923970e7f1e32e096e711e1a7a47e3182b1647996aeb"
+      "arvo-format": "cc4a837f829f6925235fc594085dadbc506cf86eb74652c491593921ff4e27a8"
     }
   },
   "tests": {},
   "bins": {
-    "arvo-contracts": "ea91500899f564eeb388bc22b8322972978e208af3e61fcbbe136899d6e5a80a"
+    "arvo-contracts": "e8425d35454ab0a9f911d0dec0b9e3fa8a7feea17e8aeca779802612d838e68b"
   }
 }
