@@ -3,14 +3,14 @@
   "flavour": "",
   "member": "arvo-placement",
   "green": {
-    "full": "fcd5ba022ffb91b51fb7e05ff3f7a7d5b27da1149675af7e0f5afd5cfe178e86",
+    "full": "5c201ba64a134f3921b2de37713f2283342d397298fbeec1052f62f6ac3dc25c",
     "own": {
-      "arvo-format": "4cbfd5fbc6d5f9c7b91c923970e7f1e32e096e711e1a7a47e3182b1647996aeb",
+      "arvo-format": "cc4a837f829f6925235fc594085dadbc506cf86eb74652c491593921ff4e27a8",
       "arvo-placement": "5c804a56b70253f976295f9c6b881b6461993428a7f9e98b728cf814378ad7e5"
     }
   },
   "tests": {},
   "bins": {
-    "arvo-placement": "b5dbf5385d582d4c186cd07951416528226370fe720ef63305ae4d864e3c8cc9"
+    "arvo-placement": "74c31c9e55356b6874c02936077552b01d4b0ff18804a975a08b6ae096d95538"
   }
 }

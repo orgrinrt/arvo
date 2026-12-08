@@ -3,9 +3,9 @@
   "flavour": "",
   "member": "arvo-format",
   "green": {
-    "full": "ab56c296b16d534c0f723ebf9f177d4618787b9bfa3c9402cc3d0930e8d0304b",
+    "full": "a895d578fdd591edf87625ae2c1330eb12a4cfc26d264141d51417a2e599be15",
     "own": {
-      "arvo-format": "e97bcc803bcb6c6aa3c1d55bfc0035cee2b96e839c53d94ee82fe8652c0e1a54"
+      "arvo-format": "40a83431a8907e6f9aeb5b384b4e25d4bab7fdf1382b22400f3c96aa014204ed"
     }
   },
   "tests": {
@@ -13,134 +13,105 @@
       "addition::tests::the_signed_oracle::subtraction_answers_as_the_oracle_does_at_every_member_up_to_eight_bits": {
         "secs": 72.0,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "apply::tests::the_oracle_sweep::the_sweep_reports_every_broken_map": {
-        "secs": 15.1,
+        "secs": 9.3,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "apply::tests::the_tie_sweep::every_admitted_width_answers_every_tie_as_the_oracles_do": {
         "secs": 133.0,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "apply::tests::the_wide_oracle_sweep::the_shipped_map_answers_as_the_oracle_does_over_the_wide_region": {
-        "secs": 10.2,
+        "secs": 5.4,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "apply::tests::the_wide_oracle_sweep::the_wide_sweep_reports_every_broken_map": {
         "secs": 13.6,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::a_byte_divides_by_the_members_of_a_zero_free_range_as_the_oracle_does": {
         "secs": 9.7,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::a_negative_exponent_divides_by_the_members_of_a_zero_free_range_as_the_oracle_does": {
-        "secs": 10.1,
+        "secs": 7.4,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::a_phase_divides_by_the_members_of_its_unreduced_spelling_as_the_oracle_does": {
-        "secs": 10.8,
+        "secs": 7.8,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
-      },
-      "division::tests::the_member_door::a_signed_byte_divides_by_the_members_of_its_negative_side_as_the_oracle_does": {
-        "secs": 9.0,
-        "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
-      },
-      "division::tests::the_member_door::a_signed_byte_divides_by_the_members_of_its_positive_side_as_the_oracle_does": {
-        "secs": 6.9,
-        "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::a_whole_phase_divides_by_its_own_members_as_the_oracle_does": {
-        "secs": 16.2,
+        "secs": 8.0,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::a_zero_free_range_divides_by_its_own_members_as_the_oracle_does": {
-        "secs": 17.1,
+        "secs": 8.7,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::radix_ten_divides_by_the_members_of_a_zero_free_range_as_the_oracle_does": {
-        "secs": 14.6,
+        "secs": 7.7,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_member_door::the_bytes_divide_by_a_range_at_radix_ten_on_their_grid_as_the_oracle_does": {
-        "secs": 14.7,
+        "secs": 7.9,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "division::tests::the_oracle::the_quotient_answers_as_the_oracle_does_at_every_member_pair_up_to_eight_bits": {
         "secs": 165.3,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "multiplication::tests::the_inverse_round_trip::the_inverse_of_three_round_trips_at_every_unsigned_width_from_one_to_64": {
-        "secs": 19.9,
+        "secs": 11.4,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       },
       "multiplication::tests::the_oracle::the_product_answers_as_the_oracle_does_at_every_member_pair_up_to_eight_bits": {
         "secs": 196.4,
         "passed": true,
-        "passed_at": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b"
+        "passed_at": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9"
       }
     },
     "arvo-format::compile_fail": {
-      "a_member_constant_below_the_bottom_is_refused_and_at_the_bottom_admitted": {
-        "secs": 10.1,
+      "a_cancelling_phase_reaches_the_slot_range_and_a_non_cancelling_one_does_not": {
+        "secs": 11.2,
         "passed": true,
-        "passed_at": "cb08218e11317673da7b73f543bd22bb27dc2fa4965f3503634a2277d84a2452"
+        "passed_at": "6d5793a00f08d2334d0c15badd3b5eb738330a964fb3a561ecdf4a281bc42ff1"
       },
-      "division_by_a_constant_zero_is_refused_and_by_a_constant_one_admitted": {
-        "secs": 5.9,
+      "a_format_is_not_a_signature": {
+        "secs": 7.6,
         "passed": true,
-        "passed_at": "cb08218e11317673da7b73f543bd22bb27dc2fa4965f3503634a2277d84a2452"
+        "passed_at": "6d5793a00f08d2334d0c15badd3b5eb738330a964fb3a561ecdf4a281bc42ff1"
       },
-      "division_over_a_magnitude_indexed_quantum_is_refused_and_a_constant_one_admitted": {
-        "secs": 6.5,
+      "conversion_over_a_remainder_no_position_holds_is_refused_and_one_it_holds_admitted": {
+        "secs": 5.5,
         "passed": true,
-        "passed_at": "cb08218e11317673da7b73f543bd22bb27dc2fa4965f3503634a2277d84a2452"
-      }
-    },
-    "arvo-format::ieee754_binary_parity": {
-      "a_planted_binary64_direction_is_reported": {
-        "secs": 5.6,
-        "passed": true,
-        "passed_at": "38733adff4d139b498d915d5deb0434d4ed7367b8560b822c8fb6c04e39f7abd"
-      },
-      "binary64_under_every_direction_is_the_host": {
-        "secs": 5.8,
-        "passed": true,
-        "passed_at": "38733adff4d139b498d915d5deb0434d4ed7367b8560b822c8fb6c04e39f7abd"
-      }
-    },
-    "arvo-format::ieee754_decimal_parity": {
-      "a_planted_decimal_direction_is_reported": {
-        "secs": 5.2,
-        "passed": true,
-        "passed_at": "aa298c93aa8f13cbc45c957fe52013a9361d8e40f0e6da39bec7891ddaa8641f"
+        "passed_at": "6d5793a00f08d2334d0c15badd3b5eb738330a964fb3a561ecdf4a281bc42ff1"
       }
     }
   },
   "bins": {
-    "arvo-format": "bc9f911fd81d0dda05fa9dff0ab6c1e4d19cfed0f4bb5ca2ce2a8c150167509b",
-    "arvo-format::compile_fail": "cb08218e11317673da7b73f543bd22bb27dc2fa4965f3503634a2277d84a2452",
-    "arvo-format::ieee754_binary_parity": "38733adff4d139b498d915d5deb0434d4ed7367b8560b822c8fb6c04e39f7abd",
-    "arvo-format::ieee754_decimal_parity": "aa298c93aa8f13cbc45c957fe52013a9361d8e40f0e6da39bec7891ddaa8641f",
-    "arvo-format::ieee754_underflow_parity": "bbb3581793d296d01bea9be4a6aeeed72144e04bf04a6e3cf47aa77ea942b286",
-    "arvo-format::matlab_fi_parity": "8cb4a6cd1962b7efe2a818f9328e4b0716f89ad89a5e02fe59918d39d9a916bb",
-    "arvo-format::matlab_fimath_parity": "09c39ee312ac12ec8e445b8d6d034ed864becfab335e4d41f7c839fba5690744",
-    "arvo-format::the_ties_away_alias": "9a352317abe3dd552176ed88781542042b408600046e12db91391da6b76b469f"
+    "arvo-format": "5002a79a7a5644cdaa2174a8406659d78606911314d63a1f2e144ac99243ffa9",
+    "arvo-format::compile_fail": "6d5793a00f08d2334d0c15badd3b5eb738330a964fb3a561ecdf4a281bc42ff1",
+    "arvo-format::ieee754_binary_parity": "bc184061c6eb2f60daca9ec48022b497bf4d609475a988c0bf79813ecceb7ef1",
+    "arvo-format::ieee754_decimal_parity": "e8232413fd65367fbec12bf168452b309012f3176ba5bfc2e258118512886510",
+    "arvo-format::ieee754_underflow_parity": "9f6ee986a14649a81c2548d7217e639e791f04774773fb41f24b19eb55b78521",
+    "arvo-format::matlab_fi_parity": "f66a801d253cf00d6cc54aa1fe210ccdb3b6ff239cd886021bfbc51cb3455397",
+    "arvo-format::matlab_fimath_parity": "713ee4d573abd3a4f002acbc51767afd9252908d6c960b5127faa1f9fb01bb9a",
+    "arvo-format::the_ties_away_alias": "d9191bcdb7596a8001ec55a971d1763f7944a1c48141cfa9941027f827a50f70"
   }
 }

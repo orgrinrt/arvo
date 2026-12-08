@@ -3,15 +3,15 @@
   "flavour": "",
   "member": "arvo-strategy",
   "green": {
-    "full": "6f32433acb21b75c881e6b9a4ca7c1cfdf08047e99d0214e858a38a1e3a62534",
+    "full": "131c2856ab6140f74604adde730b1a18fb6135c6651312b06dea11d154eee006",
     "own": {
-      "arvo-format": "4cbfd5fbc6d5f9c7b91c923970e7f1e32e096e711e1a7a47e3182b1647996aeb",
+      "arvo-format": "cc4a837f829f6925235fc594085dadbc506cf86eb74652c491593921ff4e27a8",
       "arvo-placement": "205c6d399250974d51ab9892ab5c9d92355f4078a7bb67807dd887003755f5c3",
       "arvo-strategy": "987f7d20725280f2a9fde5c37828cbc6c8726f34b8358fb34dc2e917fd189c96"
     }
   },
   "tests": {},
   "bins": {
-    "arvo-strategy": "25f7e8b342323017e9a0b3ec3885c89252e9458359de704e9d18b788e9703c0b"
+    "arvo-strategy": "086138ccc862d8085fbf7206d731b9a952f063ab7cedf257531ee855c8122bce"
   }
 }

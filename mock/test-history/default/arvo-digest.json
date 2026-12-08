@@ -3,22 +3,22 @@
   "flavour": "",
   "member": "arvo-digest",
   "green": {
-    "full": "11b64e2b4ac3175549c6215b41314b0f34911db72a30352364dd094ca86271b3",
+    "full": "ec3b78fc4da4f5ff5d261ed005185400d6cfa511d50e8ab75cac5f91fd343a8e",
     "own": {
       "arvo-bits": "0050cac88dabb761aab3d227527f294c739821c894ed11aa13970ca559f7707a",
       "arvo-contracts": "914bc2d55083275bd3f76882893831dde87947ff4e9447dab77cbc64655a5548",
       "arvo-digest": "cd6fdd810b3d567eea533dcc20cbe892cdc0a669c2fec85f2e1c9b74e22c6e21",
-      "arvo-format": "4cbfd5fbc6d5f9c7b91c923970e7f1e32e096e711e1a7a47e3182b1647996aeb",
+      "arvo-format": "cc4a837f829f6925235fc594085dadbc506cf86eb74652c491593921ff4e27a8",
       "arvo-numeral": "9a33306d12db5f7ad12ac721abe4425a03c30060fb7bcb352611c4634a3cb187",
       "arvo-placement": "205c6d399250974d51ab9892ab5c9d92355f4078a7bb67807dd887003755f5c3"
     }
   },
   "tests": {},
   "bins": {
-    "arvo-digest": "8debb5c5a62b87f34e980a2e6710829ae8fdbd2cb2905a49ea6850826efb088a",
-    "arvo-digest::bits": "9a247fd66180d51016558b6565b02827cfecdf320cc3ed7ff338fa2429493ff5",
-    "arvo-digest::fnv1a": "4b6224ab900c44e192dcba4ffcc6762c4c253ecbf118e8d0f8c0d7503f845fdd",
-    "arvo-digest::refused": "8407d2e07ecdf1614b9d6d57a49cd61f2c0de19676fd27ab9b5c6fe6d8362e31",
-    "arvo-digest::xxh3": "c09817bd3ba29e28282f7ab11ba03cd36617b70cb65516c57549d6b1ca0005f4"
+    "arvo-digest": "405cb62f115df4e26f48c2ffca342d9f64c8e51cc5f7248abfc5e2b1394f959c",
+    "arvo-digest::bits": "040a503d98b450b99e8cdaa9faf21bc6dc63cbff447c1b47976b778736656dcc",
+    "arvo-digest::fnv1a": "198642483ccfeb281693ca5465cf9de572732e06d47f1b4188deffa72bfe6bea",
+    "arvo-digest::refused": "986f56fe4d9f4684a95ec409905f587e8f45b28f582f760391c4c1779671c269",
+    "arvo-digest::xxh3": "56d33cb8a6c9c37878ff63a11b690dac61e544b4ca310f31aa9c09b7ff9493e1"
   }
 }
