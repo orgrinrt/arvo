@@ -2,6 +2,8 @@
 
 Source material backing the arvo designs. Research notes are NOT gated by the writing-style lint: files under this directory (and its subdirectories) are archival and preserved verbatim from their origins where applicable.
 
+Everything else here is arvo's own research, one note or directory per sitting, named `<timestamp>_<topic>`: panels, reviews and second reads, with the probe crates that back a note in a `*_probes` directory beside it and the committed sketches under `sketches/`. Sort by name to read them in the order they were written.
+
 ## `imported-from-polka-dots/`
 
 Primary sources copied verbatim from `~/Dev/polka-dots/`. The polka-dots workspace is where arvo's numeric foundations were originally researched and ratified.
