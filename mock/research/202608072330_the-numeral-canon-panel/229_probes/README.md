@@ -26,3 +26,13 @@ committed ones are recorded in `reproduction.txt`.
   with its own three controls, all passing.
 - `compile_time_spans.sh` / `.out`: rows whose claim is about const evaluation
   or staging, and what their predicate says.
+
+**Added after, probes A to G** (each a single `.rs` that `rustc -O` builds, with its output in `<letter>_output.txt`; `modes.rs` defines the rounding operations once and every probe includes it):
+
+- `a_pairwise_disagreement.rs`: whether a name denotes one operation, counting where its candidate readings disagree over the whole representable domain.
+- `b_translation_equivariance.rs`: translation equivariance, the property two canon law rows state.
+- `c_negation_conjugacy.rs`: which operations are odd under negation, and each one's conjugate.
+- `d_stochastic_readings.rs`: the readings of `stochastic`, compared as distributions since it is not a function.
+- `e_mean_error.rs`: the mean error each operation carries over the whole domain.
+- `f_every_tie_rule.rs`: whether the trade B and E found is forced, or a tie rule nobody has named escapes it.
+- `g_stochastic_equivariance.rs`: F showed no deterministic nearest mode is both translation equivariant and unbiased; whether `stochastic` escapes that, checked on the whole output distribution.
