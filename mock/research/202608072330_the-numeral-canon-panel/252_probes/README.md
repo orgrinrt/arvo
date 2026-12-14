@@ -14,9 +14,11 @@ thing: does the consumer need the gate.
 
     ./run.sh && ./run2.sh && ./run3.sh && ./run4.sh
 
-Output is captured under `out/` and is committed. `run.sh` writes `out/a`, `out/b`
-and `out/c`; `run2.sh` writes `out/d`; `run3.sh` writes `out/e`; `run4.sh` writes
-`out/f`. Exit status is not the result; the captured text is.
+Output is captured under `out/` and is committed, one file per arm, named by its
+letter: `out/a_generic_const_exprs.txt`, `out/b_adt_const_params.txt` and
+`out/c_assoc_const.txt` from `run.sh`, `out/d_discriminating_controls.txt` from `run2.sh`,
+`out/e_bound_shape.txt` from `run3.sh`, `out/f_bound_is_checked.txt` from `run4.sh`, and
+the toolchain in `out/00_toolchain.txt`. Below, `out/a` and the like name those files by letter. Exit status is not the result; the captured text is.
 
 ## The arms, and what each was for
 
